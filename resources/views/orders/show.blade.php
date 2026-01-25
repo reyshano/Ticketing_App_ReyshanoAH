@@ -47,3 +47,4 @@
       <a href="{{ route('orders.index') }}" class="btn btn-primary text-white">Kembali ke Riwayat Pembelian</a>
     </div>
   </section>
+</x-layouts.app>
